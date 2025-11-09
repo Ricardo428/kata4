@@ -1,8 +1,6 @@
-package software.ulpgc.kata4;
+package software.ulpgc.kata4.app;
 
-import software.ulpgc.kata4.io.MovieDeserializer;
-import software.ulpgc.kata4.io.RemoteMovieLoader;
-import software.ulpgc.kata4.model.Histogram;
+import software.ulpgc.kata4.viewmodel.Histogram;
 import software.ulpgc.kata4.model.Movie;
 import software.ulpgc.kata4.tasks.HistogramBuilder;
 
@@ -10,7 +8,7 @@ import java.util.List;
 
 public class Main {
 
-    private static final String url = "https://datasets.imdbws.com/title.basics.tsv.gz";
+    private static final String url =
 
     public static void main(String[] args) {
         List<Movie> movies = new RemoteMovieLoader(url, str -> MovieDeserializer.fromTsv(str)).loadAll();

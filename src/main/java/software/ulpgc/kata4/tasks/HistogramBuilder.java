@@ -1,6 +1,6 @@
 package software.ulpgc.kata4.tasks;
 
-import software.ulpgc.kata4.model.Histogram;
+import software.ulpgc.kata4.viewmodel.Histogram;
 import software.ulpgc.kata4.model.Movie;
 
 import java.util.List;
